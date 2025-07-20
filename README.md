@@ -1,4 +1,4 @@
-# KNEL-SwEng-Platform-GISr
+# KNEL-SwEng-Platform-GIS
 
 All things related to GIS backend/middleware (off the shelf)(third party components)(and anything we develop internally) platform at TSYS/HFNOC/SDG/FNF. 
 
